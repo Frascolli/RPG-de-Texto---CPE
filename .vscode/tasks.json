@@ -1,0 +1,24 @@
+{
+  // Menu "Terminal > Executar Tarefa..." e escolha "Gerar .exe".
+  // Antes, uma vez só, rode no terminal: python -m pip install pyinstaller
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Gerar .exe",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "-m", "PyInstaller",
+        "--onefile", "--console",
+        "--name", "LendaDePedravale",
+        "--distpath", "dist",
+        "--workpath", "build",
+        "--specpath", "build",
+        "--noconfirm",
+        "main.py"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

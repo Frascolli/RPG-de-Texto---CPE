@@ -1,0 +1,30 @@
+{
+  // Aperte F5 (ou vá em "Executar e Depurar") e escolha uma opção.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "▶ Jogar (main.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Demo da parte A (arena)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/demo_parte_a.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Testar o arquivo aberto",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
